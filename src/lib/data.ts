@@ -114,6 +114,23 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/sadinipathirana/DocChat-AI",
   },
+   {
+    title: "Task Tracker",
+    category: "Full Stack",
+    description:
+      "A full-stack Task Tracker application with secure user authentication, role-based access control (User/Admin), and complete CRUD functionality for task management. Implemented real-time task updates, filtering, pagination, and database persistence to provide a seamless user experience. Built RESTful APIs with robust validation, automated testing and CI/CD pipeline integration.",
+    technologies: [
+      "Node.js",
+      "Express.js",
+      "React Vite",
+      "MongoDB",
+      "Socket.io",
+      "JSON Web Token (JWT)",
+      "Continuous Integration and Continuous Delivery (CI/CD)",
+      "REST APIs",
+    ],
+    githubUrl: "https://github.com/sadinipathirana/Task-Track-Application",
+  },
   {
     title:
       "Blockchain Based Vehicle Registration & Ownership Management System",
